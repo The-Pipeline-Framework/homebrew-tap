@@ -1,22 +1,22 @@
-# Generated with JReleaser 1.26.0 at 2026-11-11T13:02:14.515467302Z
+# Generated with JReleaser 1.26.0 at 2026-11-30T18:23:32.922324027Z
 
 class Tpf < Formula
   desc "Verify and deploy immutable TPF Releases"
   homepage "https://pipelineframework.org"
-  version "26.11.2"
+  version "26.11.3"
   license "Apache-2.0"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/The-Pipeline-Framework/pipelineframework-cli/releases/download/v26.11.2/tpf-26.11.2-linux-aarch_64.zip"
-    sha256 "2d068737cdcd7b946f91d3e638df27d5647c9e533833b6b5f52f1eaaeac17f76"
+    url "https://github.com/The-Pipeline-Framework/pipelineframework-cli/releases/download/v26.11.3/tpf-26.11.3-linux-aarch_64.zip"
+    sha256 "849f0eab8446c4f6e2ccf2b11a41979a91baf1be2927701a3fc7138f4ba634a4"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/The-Pipeline-Framework/pipelineframework-cli/releases/download/v26.11.2/tpf-26.11.2-linux-x86_64.zip"
-    sha256 "c153eeed5fa460c0b41435c62508d9990fb4d7ae2e4c6a9ed7cf486db2ad5c34"
+    url "https://github.com/The-Pipeline-Framework/pipelineframework-cli/releases/download/v26.11.3/tpf-26.11.3-linux-x86_64.zip"
+    sha256 "6b06bf2bc721e66c8bd71da8eaeafa1b9582526f3639a515f16540c4f87e6653"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/The-Pipeline-Framework/pipelineframework-cli/releases/download/v26.11.2/tpf-26.11.2-osx-aarch_64.zip"
-    sha256 "229a6c3df29590cd4d157068658a3d72ebeaee69e89cfac8dca2fd1ce3a3b8c1"
+    url "https://github.com/The-Pipeline-Framework/pipelineframework-cli/releases/download/v26.11.3/tpf-26.11.3-osx-aarch_64.zip"
+    sha256 "700caa7eb994f30f7343ae5754a27c0ba3374bd2fe5ef0886b9c7137601a15f8"
   end
 
 
@@ -27,6 +27,6 @@ class Tpf < Formula
 
   test do
     output = shell_output("#{bin}/tpf --version")
-    assert_match "26.11.2", output
+    assert_match "26.11.3", output
   end
 end
